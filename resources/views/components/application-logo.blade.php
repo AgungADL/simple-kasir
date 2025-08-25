@@ -1,0 +1,1 @@
+<img src="{{ asset('images/LogoYD_Light-removebg-preview.png') }}" alt="Logo" {{ $attributes }}>
